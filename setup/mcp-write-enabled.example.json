@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "abi-ado-demo": {
+      "type": "http",
+      "url": "https://mcp.dev.azure.com/sbodhankar0209",
+      "headers": {
+        "X-MCP-Tools": "core_list_projects,core_list_project_teams,wit_work_item,wit_query,work,wit_work_item_write"
+      },
+      "tools": [
+        "core_list_projects",
+        "core_list_project_teams",
+        "wit_work_item",
+        "wit_query",
+        "work",
+        "wit_work_item_write"
+      ]
+    }
+  }
+}
